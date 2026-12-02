@@ -16,5 +16,6 @@ Sections: Hero (Top Rated, $14,253 / 394 orders in 90 days) → 01 Introduction 
 05 Principles → 06 Services → 07 Education → 08 Let's Talk.
 
 Files: index.html, style.css, main.js, scene.js (custom cursor), profile.jpg, vercel.json
-Status: Built + locally verified 2026-12-02 (HTTP 200 for page, CSS, JS, photo; 8 work cards).
-Not yet pushed to GitHub / deployed — awaiting user's go-ahead.
+Status: Built + locally verified 2026-12-02, then PUSHED + DEPLOYED + LIVE-VERIFIED 2026-12-02.
+GitHub PUBLIC https://github.com/nomanshahid106-crypto/portfolio-ecommerce (commit 139b2a23; repo created via browser — connector create_repository 403; photo embedded as base64 in index.html, profile.jpg local only).
+Vercel live https://portfolio-ecommerce-zeta.vercel.app — Git-connected (pushes auto-deploy), Vercel Authentication disabled, public fetch verified (title + hero + all 8 sections, no login wall).
